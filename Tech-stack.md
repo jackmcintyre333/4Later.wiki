@@ -1,4 +1,6 @@
-Tech stack
-Expo Go - Backend and Front end 
-Firebase - database to store pictures 
-AuthZero - keep track of users
+## Tech Stack
+
+- **Expo Go** - Backend and Frontend  
+- **Firebase** - Database to store pictures  
+- **Auth0** - Keep track of users  
+
